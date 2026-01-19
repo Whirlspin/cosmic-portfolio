@@ -5,7 +5,9 @@ import {
   MapPin,
   Phone,
   Send,
+  X,
   Twitter,
+  Github,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useToast } from "@/hooks/use-toast";
@@ -41,12 +43,9 @@ export const ContactSection = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           <div className="space-y-8">
-            <h3 className="text-2xl font-semibold mb-6">
-              Contact Information
-            </h3>
+            <h3 className="text-2xl font-semibold mb-6">Contact Information</h3>
 
             <div className="flex flex-col justify-center space-y-6">
-
               <div className="flex mx-auto w-full lg:w-2/3 space-x-4">
                 <div className="p-3 rounded-full bg-primary/30">
                   <Phone className="h-6 w-6 text-primary" />
@@ -68,25 +67,31 @@ export const ContactSection = () => {
                 </div>
                 <div>
                   <h4 className="font-medium text-left"> Location</h4>
-                  <a className="text-muted-foreground">
-                    Trowbridge, Wiltshire, England
-                  </a>
+                  <a className="text-muted-foreground">Wiltshire, England</a>
                 </div>
               </div>
-
             </div>
 
             <div className="pt-8">
               <h4 className="font-medium mb-4"> Connect With Me</h4>
               <div className="flex space-x-4 justify-center">
-                <a href="https://www.linkedin.com/in/jethroedwards/" target="_blank">
+                <a
+                  href="https://www.linkedin.com/in/jethroedwards/"
+                  target="_blank"
+                >
                   <Linkedin />
                 </a>
                 <a href="https://x.com/jethro_edwards" target="_blank">
-                  <Twitter />
+                  <X />
                 </a>
-                <a href="https://www.facebook.com/jethrodigital/" target="_blank">
+                <a
+                  href="https://www.facebook.com/jethrodigital/"
+                  target="_blank"
+                >
                   <Facebook />
+                </a>
+                <a href="https://github.com/Whirlspin" target="_blank">
+                  <Github />
                 </a>
               </div>
             </div>
@@ -151,7 +156,7 @@ export const ContactSection = () => {
                 type="submit"
                 disabled={isSubmitting}
                 className={cn(
-                  "cosmic-button w-full flex items-center justify-center gap-2"
+                  "cosmic-button w-full flex items-center justify-center gap-2",
                 )}
               >
                 {isSubmitting ? "Sending..." : "Send Message"}

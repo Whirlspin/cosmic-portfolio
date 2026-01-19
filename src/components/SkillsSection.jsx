@@ -3,36 +3,34 @@ import { useState } from "react";
 const skills = [
   // Frontend
   { name: "HTML/CSS", level: 90, category: "frontend" },
-  { name: "JavaScript", level: 50, category: "frontend" },
+  { name: "JavaScript", level: 60, category: "frontend" },
   { name: "React", level: 50, category: "frontend" },
-  { name: "TypeScript", level: 20, category: "frontend" },
-  { name: "Tailwind CSS", level: 60, category: "frontend" },
-  { name: "Bootstrap", level: 90, category: "frontend" },
+  { name: "TypeScript", level: 60, category: "frontend" },
+  { name: "NextJS", level: 60, category: "frontend" },
+  { name: "Tailwind CSS", level: 95, category: "frontend" },
   { name: "WordPress", level: 90, category: "frontend" },
 
   // Tools
   { name: "Figma", level: 90, category: "tools" },
   { name: "Miro", level: 95, category: "tools" },
-  { name: "Photoshop", level: 90, category: "tools" },
-  { name: "After Effects", level: 80, category: "tools" },
-  { name: "Illustrator", level: 90, category: "tools" },
+  { name: "Gimp", level: 80, category: "tools" },
   { name: "VS Code", level: 80, category: "tools" },
   { name: "Github", level: 70, category: "tools" },
 
   // Research
-  // { name: "Google Analytics", level: 80, category: "research" },
-  // { name: "Hotjar", level: 75, category: "research" },
-  // { name: "Quantum Metric", level: 70, category: "research" },
-  // { name: "ContentSquare", level: 65, category: "research" },
+  { name: "Google Analytics", level: 80, category: "research" },
+  { name: "Hotjar", level: 75, category: "research" },
+  { name: "Microsoft Clarity", level: 70, category: "research" },
+  { name: "PostHog", level: 40, category: "research" },
 ];
 
-const categories = ["all", "frontend", "tools"];
+const categories = ["all", "frontend", "tools", "research"];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");
 
   const filteredSkills = skills.filter(
-    (skill) => activeCategory === "all" || skill.category === activeCategory
+    (skill) => activeCategory === "all" || skill.category === activeCategory,
   );
 
   return (
