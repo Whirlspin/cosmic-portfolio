@@ -31,7 +31,7 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="https://storage.googleapis.com/otta-uploads/candidate-cv/PHmm3pxZj-96qg1wfW9Zc2GnLbusoR8opt8J7LhmdQg.pdf"
+                href="https://storage.googleapis.com/otta-uploads/candidate-cv/Y313seYLywLnXsQg42_iJ2Bq6tzopVZc4jkw-6T1yl8.pdf"
                 target="_blank"
                 className="px-6 py-2 pb-3 rounded-full border border-primary text-primary hover:bg-primary/20 transition-colors duration-300"
               >
